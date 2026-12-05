@@ -94,7 +94,7 @@ img{display:block;max-width:100%}
 #coast{height:1100vh;position:relative;background:var(--paper)}
 #coast .stick{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center}
 #coast .track{display:flex;align-items:center;gap:6vw;padding-left:10vw;will-change:transform}
-#coast .word{font-size:clamp(160px,26vw,420px);white-space:nowrap}
+#coast .word{font-size:min(17vw,62vh);white-space:nowrap;flex:0 0 auto;text-align:center}
 #coast .card{flex:0 0 auto;width:30vw;max-width:460px}
 #coast .card img{width:100%;aspect-ratio:4/5;object-fit:cover}
 #coast .panel{position:relative;flex:0 0 100vw;width:100vw;height:100vh}
@@ -179,6 +179,14 @@ img{display:block;max-width:100%}
   .rail{display:none}.brand{width:64px;height:64px;top:16px;left:16px}
 }
 </style>
+<script>
+(function(){var P={
+ a:{ink:'#17324A',paper:'#ECEEEA',sea:'#B0BFCB',night:'#0E2233',terra:'#2F6F8F'},
+ b:{ink:'#1F3A2E',paper:'#EEF0EA',sea:'#BFCFC2',night:'#1F3A2E',terra:'#B4552E'},
+ c:{ink:'#14323D',paper:'#F4F4F1',sea:'#E9C2AC',night:'#0F4C5C',terra:'#C8643F'}};
+var k=new URLSearchParams(location.search).get('p');if(!P[k])return;var d=document.documentElement.style;
+for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].paper);d.setProperty('--wood',P[k].night);})();
+</script>
 </head>
 <body>
 
@@ -240,7 +248,7 @@ img{display:block;max-width:100%}
       <div class="disp word">Pacific</div>
       <div class="num panel r"><img src="img/railing-beach.jpg" alt=""><div class="disp n">Twice</div><p>As many people fly into Puerto Escondido as in 2019. Five new direct flights from the US and Canada.</p><div class="src">AFAC · PXM passengers 2019 vs 2025</div></div>
       <div class="num panel"><img src="img/palapa-deck.jpg" alt=""><div class="disp n">0</div><p>Big resorts on this beach. Only small posadas and cabañas, about 10 rooms each.</p><div class="src">Sectur Oaxaca 2025 · hotels by category</div></div>
-      <div class="disp word">Why here</div>
+      <div class="disp word">Why<br>here</div>
       <div class="num panel"><img src="img/hero-terrace-bay.jpg" alt=""><div class="disp n">70 min</div><p>By car to Zicatela, the "Mexican Pipeline". A World Surfing Reserve since March 2026. Easy waves at San Agustinillo.</p><div class="src">Save The Waves · WSR #14 · drive time Google Maps</div></div>
       <div class="num panel r"><img src="img/stairs-outside.jpg" alt=""><div class="disp n">3 hours</div><p>Direct from Houston (2h47). Dallas 3h16. Toronto and Vancouver fly direct in winter.</p><div class="src">Airline schedules · Jan 2027 · seasonal routes</div></div>
       <div class="num panel"><img src="img/facade.jpg" alt=""><div class="disp n">18</div><p>Homicides per 100,000 people in Oaxaca. The national average is 21. Canada has no regional warning for Oaxaca.</p><div class="src">INEGI 2025 (preliminary) · Canada travel advice 3 Dec 2026 · [verify US level on travel.state.gov]</div></div>
