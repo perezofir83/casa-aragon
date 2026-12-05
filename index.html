@@ -35,7 +35,7 @@ img{display:block;max-width:100%}
 .num{position:relative;height:100vh;overflow:hidden;color:#fff}
 .num img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.74)}
 .num .n{position:absolute;left:6vw;bottom:20vh;font-size:12vw}
-.num p{position:absolute;left:6vw;bottom:11vh;max-width:34ch;font-size:13px}
+.num p{position:absolute;left:6vw;bottom:11vh;max-width:36ch;font-size:16px;line-height:1.45;font-weight:400;text-transform:none;letter-spacing:0}
 .num .src{position:absolute;left:6vw;bottom:5vh;font-size:9.6px;letter-spacing:.32em;opacity:.75;max-width:60ch}
 .num.r .n,.num.r p,.num.r .src{left:auto;right:6vw;text-align:right}
 .num .lead{position:absolute;left:6vw;right:6vw;top:22vh;font-size:6vw}
@@ -61,7 +61,7 @@ img{display:block;max-width:100%}
 #hero .photo{position:absolute;inset:0;clip-path:inset(6vh 22vw 0 22vw round 50vw 50vw 0 0);will-change:clip-path}
 #hero .photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
 #hero .title{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding-top:7vh;color:#fff;z-index:3;pointer-events:none}
-#hero .title .disp{font-size:clamp(70px,12vw,190px);text-align:center;text-shadow:0 2px 30px #0003}
+#hero .title .disp{font-size:clamp(70px,12vw,190px);text-align:center}
 #hero .title .script{font-size:clamp(50px,7vw,110px);margin-top:-.35em;margin-left:6vw}
 #hero .switch{position:absolute;left:0;right:0;top:62vh;display:flex;justify-content:space-between;align-items:center;padding:0 5vw;color:#fff;z-index:3}
 #hero .switch .disp{font-size:clamp(20px,2vw,32px);color:var(--ink);max-width:14vw}
@@ -131,8 +131,8 @@ img{display:block;max-width:100%}
 
 /* 7 FEEL — full bleed quote */
 #feel{height:130vh;position:relative;overflow:hidden}
-#feel img{position:absolute;inset:-10% 0;width:100%;height:120%;object-fit:cover}
-#feel blockquote{position:absolute;right:6vw;bottom:12vh;max-width:640px;color:#fff;font-size:clamp(28px,2.8vw,44px);text-shadow:0 2px 24px #0006}
+#feel img{position:absolute;inset:-10% 0;width:100%;height:120%;object-fit:cover;filter:brightness(.8)}
+#feel blockquote{position:absolute;right:6vw;bottom:12vh;max-width:640px;color:#fff;font-size:clamp(28px,2.8vw,44px)}
 #feel blockquote::before{content:"\201C";display:block;font-size:2em;line-height:.6}
 
 /* 8 SPACE */
@@ -245,14 +245,14 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
     <span class="frame-tag">Frame 4 · The coast and its potential</span>
     <div class="track" id="coastTrack">
       <div class="disp word">Oaxaca</div>
-      <div class="num panel"><img src="img/terrace-bay-2.jpg" alt=""><div class="disp n">63%</div><p>More people come to this coast every year. 63% more than in 2019.</p><div class="src">Sectur Oaxaca · Ventanilla–Puerto Ángel · 2019 vs 2025</div></div>
+      <div class="num panel"><img src="img/terrace-bay-2.jpg" alt=""><div class="disp n">63%</div><p>More visitors to this coast than in 2019.</p><div class="src">Sectur Oaxaca · Ventanilla–Puerto Ángel · 2019 vs 2025</div></div>
       <div class="disp word">Pacific</div>
       <div class="num panel r"><img src="img/railing-beach.jpg" alt=""><div class="disp n">Twice</div><p>As many people fly into Puerto Escondido as in 2019. Five new direct flights from the US and Canada.</p><div class="src">AFAC · PXM passengers 2019 vs 2025</div></div>
-      <div class="num panel"><img src="img/palapa-deck.jpg" alt=""><div class="disp n">0</div><p>Big resorts on this beach. Only small posadas and cabañas, about 10 rooms each.</p><div class="src">Sectur Oaxaca 2025 · hotels by category</div></div>
+      <div class="num panel"><img src="img/palapa-deck.jpg" alt=""><div class="disp n">0</div><p>Five-star hotels on this coast. Only small posadas and cabañas, about 10 rooms each.</p><div class="src">Sectur Oaxaca 2025 · hotels by category</div></div>
       <div class="disp word">Why<br>here</div>
       <div class="num panel"><img src="img/hero-terrace-bay.jpg" alt=""><div class="disp n">70 min</div><p>By car to Zicatela, the "Mexican Pipeline". A World Surfing Reserve since March 2026. Easy waves at San Agustinillo.</p><div class="src">Save The Waves · WSR #14 · drive time Google Maps</div></div>
       <div class="num panel r"><img src="img/stairs-outside.jpg" alt=""><div class="disp n">3 hours</div><p>Direct from Houston (2h47). Dallas 3h16. Toronto and Vancouver fly direct in winter.</p><div class="src">Airline schedules · Jan 2027 · seasonal routes</div></div>
-      <div class="num panel"><img src="img/facade.jpg" alt=""><div class="disp n">18</div><p>Homicides per 100,000 people in Oaxaca. The national average is 21. Canada has no regional warning for Oaxaca.</p><div class="src">INEGI 2025 (preliminary) · Canada travel advice 3 Dec 2026 · [verify US level on travel.state.gov]</div></div>
+      <div class="num panel"><img src="img/facade.jpg" alt=""><div class="disp n">18</div><p>Homicides per 100,000 people in Oaxaca. The national average is 21. Canada has no regional warning for Oaxaca.</p><div class="src">INEGI 2025 (preliminary) · Canada travel advice 3 Dec 2026</div></div>
       <div class="disp word">Coast</div>
     </div>
   </div>
@@ -294,7 +294,7 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
 <div class="nums" id="lifeNums">
   <div class="num panel"><img src="img/lounge-terrace.jpg" alt=""><div class="disp n">355</div><p>Places to eat and drink within 10 minutes of the door.</p><div class="src">Google Maps count · Zipolite to Mazunte · Dec 2026</div></div>
   <div class="num panel r"><img src="img/pergola-terrace.jpg" alt=""><div class="disp n">85</div><p>Bars and night spots. Most of them in Zipolite, 3 minutes away.</p><div class="src">Google Maps count · Dec 2026</div></div>
-  <div class="num panel"><img src="img/kitchen.jpg" alt=""><div class="disp n">20</div><p>Kitchens of the world: Moroccan, French, Italian, Thai, sushi, Oaxacan and more.</p><div class="src">Google Maps categories · Dec 2026</div></div>
+  <div class="num panel"><img src="img/kitchen.jpg" alt=""><div class="disp n">20</div><p>Kinds of food: Moroccan, French, Italian, Thai, sushi, Oaxacan and more.</p><div class="src">Google Maps categories · Dec 2026</div></div>
   <div class="num panel r"><img src="img/bedroom-palapa.jpg" alt=""><div class="disp n">105</div><p>Places that guests rate 4.5 stars or more.</p><div class="src">Google Maps · 50+ reviews each · Dec 2026</div></div>
 </div>
 
@@ -328,15 +328,15 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
 <!-- 9 INVEST -->
 <section id="invest" class="nums">
   <div class="num"><span class="frame-tag">Frame 9 · The house as an investment</span><img src="img/terrace-bay-2.jpg" alt=""><div class="disp lead">When you are away,<br>the house works.</div></div>
-  <div class="num panel"><img src="img/terrace-wide.jpg" alt=""><div class="disp n">3,000</div><p>Pesos a night. What the best houses in Zipolite charge from December to April.</p><div class="src">AirROI · top 10% of Zipolite listings · 2025–26</div></div>
+  <div class="num panel"><img src="img/terrace-wide.jpg" alt=""><div class="disp n">3,000</div><p>Pesos a night, December to April. The top 10% of Zipolite rentals charge 2,750. This house sits just above.</p><div class="src">AirROI · top 10% of Zipolite listings · 2025–26</div></div>
   <div class="num panel r"><img src="img/living.jpg" alt=""><div class="disp n">30,000</div><p>Pesos a month, when you rent it for long stays in the quiet months.</p><div class="src">Monthly rents for sea-view 2BR houses · Puerto Escondido, Huatulco</div></div>
   <div class="num panel"><img src="img/bedroom.jpg" alt=""><div class="disp n">32,000</div><p>Pesos a month left for you after all costs, in a normal year.</p><div class="src">Own rental model · base case · 6.4% a year after costs</div></div>
-  <div class="num panel r"><img src="img/house-in-jungle.jpg" alt=""><div class="disp n">6.4%</div><p>Of the price comes back to you every year after costs, in a normal year. A quiet year gives 5.5%. A good year gives 7.6%.</p><div class="src">Own rental model · 3 scenarios · research/rental-model.md</div></div>
+  <div class="num panel r"><img src="img/house-in-jungle.jpg" alt=""><div class="disp n">6.4%</div><p>Of the price comes back to you every year after costs, in a normal year. A quiet year gives 5.5%. A good year gives 7.6%.</p><div class="src">Own rental model · 3 scenarios</div></div>
 </section>
 
 <!-- 10 COMPARE (comunal land only, per Ofir) -->
 <section id="compare" class="nums">
-  <div class="num"><span class="frame-tag">Frame 10 · Comparison</span><img src="img/stairs-living.jpg" alt=""><div class="disp n">33,333</div><p>Pesos per m². The middle of what houses on comunal land ask between Zipolite and Mazunte.</p><div class="src">21 comunal-land listings · Dec 2026 · research/comparables-comunal.md</div></div>
+  <div class="num"><span class="frame-tag">Frame 10 · Comparison</span><img src="img/stairs-living.jpg" alt=""><div class="disp n">33,333</div><p>Pesos per m². The middle of what houses on comunal land ask between Zipolite and Mazunte.</p><div class="src">21 comunal-land listings · Dec 2026</div></div>
   <div class="num list"><img src="img/terrace-wide.jpg" alt="">
   <table>
     <tr><th>Comunal land only</th><th></th><th>Built</th><th>Asking</th><th>Per m²</th></tr>
@@ -360,7 +360,7 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
   <ol>
     <li><b>1</b><span class="ph">[Comunal land, like most of this coast]</span></li>
     <li><b>2</b><span class="ph">[Posesión transferred to you]</span></li>
-    <li><b>3</b><span class="ph">[The comunidad signs. Foreign buyers accepted]</span></li>
+    <li><b>3</b><span class="ph">[The comunidad signs. Foreign buyers: lawyer to confirm]</span></li>
     <li><b>4</b><span class="ph">[A local lawyer guides each step]</span></li>
   </ol>
 </section>
@@ -379,7 +379,7 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
     <select name="interest"><option>Live in it</option><option>Invest and rent</option><option>Both</option></select>
     <textarea name="message" placeholder="Message"></textarea>
     <button type="submit">Send</button>
-    <p class="small" style="opacity:.6">[Form goes to Ofir's email — not connected yet]</p>
+    <p class="small" style="opacity:.6">[Not connected yet]</p>
   </form>
   <footer class="small"><span>Casa Aragón · Playa Aragón, Oaxaca</span><span>© 2026</span></footer>
 </section>
