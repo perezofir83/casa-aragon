@@ -56,15 +56,16 @@ img{display:block;max-width:100%}
 .rail i{position:absolute;left:-2px;top:0;width:5px;height:40px;background:#fff}
 
 /* 1 HERO */
-#hero{height:420vh;position:relative;background:var(--night)}
+#hero{height:420vh;position:relative;background:var(--paper)}
 #hero .stick{position:sticky;top:0;height:100vh;overflow:hidden}
 #hero .photo{position:absolute;inset:0;clip-path:inset(6vh 22vw 0 22vw round 50vw 50vw 0 0);will-change:clip-path}
 #hero .photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
 #hero .title{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding-top:7vh;color:#fff;z-index:3;pointer-events:none}
 #hero .title .disp{font-size:clamp(70px,12vw,190px);text-align:center;text-shadow:0 2px 30px #0003}
 #hero .title .script{font-size:clamp(50px,7vw,110px);margin-top:-.35em;margin-left:6vw}
-#hero .switch{position:absolute;left:0;right:0;top:62vh;display:flex;justify-content:space-between;padding:0 20vw;color:#fff;z-index:3}
-#hero .switch .disp{font-size:clamp(22px,2.2vw,34px)}
+#hero .switch{position:absolute;left:0;right:0;top:62vh;display:flex;justify-content:space-between;align-items:center;padding:0 5vw;color:#fff;z-index:3}
+#hero .switch .disp{font-size:clamp(20px,2vw,32px);color:var(--ink);max-width:14vw}
+#hero .switch .disp:last-child{text-align:right}
 #hero .switch .toggle{display:flex;gap:14px;align-items:center;font:600 expanded 10px Archivo;letter-spacing:.2em}
 #hero .switch .toggle b{width:70px;height:1px;background:#fff8}
 #hero .hint{position:absolute;bottom:4vh;left:50%;transform:translateX(-50%);color:#fff;z-index:3}
