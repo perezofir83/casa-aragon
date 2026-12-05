@@ -14,10 +14,10 @@
   --ink:#17324A;    /* deep Pacific (ERA #17233B) */
   --paper:#ECEEEA;  /* lime plaster (ERA #F3F3EC) */
   --sand:#ECEEEA;
-  --sea:#B0BFCB;    /* Pacific haze (ERA #B5CEDB) */
-  --wood:#3B2A21;   /* parota wood (ERA #340C24) */
-  --terra:#3B2A21;
-  --night:#3B2A21;
+  --sea:#BFD2E2;    /* sky over the house, sampled from facade-2 (ERA #B5CEDB) */
+  --wood:#17324A;
+  --terra:#4F6B84;  /* Pacific seen from the terrace, sampled from hero photo */
+  --night:#17324A;  /* one dark: the ink itself, as ERA does */
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:auto}
@@ -73,7 +73,7 @@ img{display:block;max-width:100%}
 #statement{position:relative;height:220vh;background:var(--night)}
 #statement .stick{position:sticky;top:0;height:100vh;overflow:hidden}
 #statement .bg{position:absolute;inset:0}
-#statement .bg img{width:100%;height:100%;object-fit:cover;filter:brightness(.8)}
+#statement .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
 #statement .arch{position:absolute;left:50%;top:100vh;width:150vw;height:150vw;margin-left:-75vw;border-radius:50%;background:var(--sea);display:flex;flex-direction:column;align-items:center}
 #statement .arch svg{width:70vw;margin-top:3vw;overflow:visible}
 #statement .arch .body{max-width:760px;text-align:center;margin-top:2vw;padding:0 24px}
@@ -214,7 +214,7 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
 <section id="statement">
   <div class="stick">
     <span class="frame-tag">Frame 2 · Statement</span>
-    <div class="bg"><img src="img/house-in-jungle.jpg" alt=""></div>
+    <div class="bg"><img src="img/facade-2.jpg" alt=""></div>
     <div class="arch" id="arch">
       <svg viewBox="0 0 1000 260"><defs><path id="arc" d="M60,250 Q500,-60 940,250"/></defs>
         <text style="font:400 58px Playfair;letter-spacing:6px;fill:#17324A;text-transform:uppercase"><textPath href="#arc" startOffset="50%" text-anchor="middle">[YOU DON'T HAVE TO CHOOSE]</textPath></text></svg>
@@ -330,7 +330,7 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
   <div class="num panel"><img src="img/terrace-wide.jpg" alt=""><div class="disp n">3,000</div><p>Pesos a night. What the best houses in Zipolite charge from December to April.</p><div class="src">AirROI · top 10% of Zipolite listings · 2025–26</div></div>
   <div class="num panel r"><img src="img/living.jpg" alt=""><div class="disp n">30,000</div><p>Pesos a month, when you rent it for long stays in the quiet months.</p><div class="src">Monthly rents for sea-view 2BR houses · Puerto Escondido, Huatulco</div></div>
   <div class="num panel"><img src="img/bedroom.jpg" alt=""><div class="disp n">32,000</div><p>Pesos a month left for you after all costs, in a normal year.</p><div class="src">Own rental model · base case · 6.4% a year after costs</div></div>
-  <div class="num panel r"><img src="img/facade-2.jpg" alt=""><div class="disp n">6.4%</div><p>Of the price comes back to you every year after costs, in a normal year. A quiet year gives 5.5%. A good year gives 7.6%.</p><div class="src">Own rental model · 3 scenarios · research/rental-model.md</div></div>
+  <div class="num panel r"><img src="img/house-in-jungle.jpg" alt=""><div class="disp n">6.4%</div><p>Of the price comes back to you every year after costs, in a normal year. A quiet year gives 5.5%. A good year gives 7.6%.</p><div class="src">Own rental model · 3 scenarios · research/rental-model.md</div></div>
 </section>
 
 <!-- 10 COMPARE (comunal land only, per Ofir) -->
