@@ -22,28 +22,32 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:auto}
 body{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:700;text-transform:uppercase;font-size:11.76px;line-height:1.45;letter-spacing:.048em;color:var(--ink);background:var(--paper);overflow-x:hidden}
-p{font-size:11.76px;line-height:1.45}
+p{font-size:15px;line-height:1.55;text-transform:none;letter-spacing:0;font-weight:400}
 img{display:block;max-width:100%}
 .disp{font-family:Playfair,serif;font-variation-settings:"wdth" 87.5,"opsz" 60;text-transform:uppercase;letter-spacing:-.024em;line-height:.87;font-weight:400}
 .script{font-family:"Pinyon Script",cursive;text-transform:none;letter-spacing:0}
-.small{font-size:9.6px;letter-spacing:.32em;text-transform:uppercase;font-weight:700}
+.small{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
 .ph{opacity:.55}            /* placeholder copy */
 .frame-tag{position:absolute;top:18px;left:50%;transform:translateX(-50%);z-index:30;font:600 expanded 10px Archivo;letter-spacing:.2em;background:#000c;color:#fff;padding:5px 10px;border-radius:20px;text-transform:uppercase;pointer-events:none}
 
 /* number screen (DESIGN.md): one number per screen, on a house photo */
 .nums{position:relative}
-.num{position:relative;height:100vh;overflow:hidden;color:#fff}
+.num{position:relative;height:100vh;overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:0 6vw 5vh}
 .num img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.74)}
-.num .n{position:absolute;left:6vw;bottom:20vh;font-size:12vw}
-.num p{position:absolute;left:6vw;bottom:11vh;max-width:36ch;font-size:16px;line-height:1.45;font-weight:400;text-transform:none;letter-spacing:0}
-.num .src{position:absolute;left:6vw;bottom:5vh;font-size:9.6px;letter-spacing:.32em;opacity:.75;max-width:60ch}
-.num.r .n,.num.r p,.num.r .src{left:auto;right:6vw;text-align:right}
+.num .n,.num p,.num .src{position:relative}
+.num .n{font-size:12vw;margin-bottom:3vh}
+.num p{max-width:40ch;font-size:16px;line-height:1.45;font-weight:400;text-transform:none;letter-spacing:0}
+.num .src{margin-top:3vh;font-size:12px;letter-spacing:.02em;text-transform:none;font-weight:400;opacity:.9;max-width:60ch}
+.num.r{align-items:flex-end}
+.num.r .n,.num.r p,.num.r .src{text-align:right}
 .num .lead{position:absolute;left:6vw;right:6vw;top:22vh;font-size:6vw}
 
-.num.list table{position:absolute;left:6vw;right:6vw;top:16vh;border-collapse:collapse;color:#fff}
-.num.list th,.num.list td{text-align:left;padding:1.6vh 10px;border-bottom:1px solid #ffffff40;font-size:11.76px}
-.num.list th{font-size:9.6px;letter-spacing:.32em}
-.num.list tr.us td{font-family:Playfair,serif;font-variation-settings:"wdth" 87.5,"opsz" 60;font-size:2.5vw;font-weight:400;letter-spacing:-.008em}
+.num.list .box{position:absolute;left:5vw;right:5vw;top:14vh;bottom:12vh;overflow:auto;background:#17324Ae0;padding:2.4vh 2vw}
+.num.list table{width:100%;border-collapse:collapse;color:#fff}
+.num.list .note{max-width:none;margin-top:2vh;font-size:13px;opacity:.9}
+.num.list th,.num.list td{text-align:left;padding:.9vh 10px;border-bottom:1px solid #ffffff40;font-size:14px;font-weight:400;text-transform:none;letter-spacing:0}
+.num.list th{font-size:11px;letter-spacing:.16em;font-weight:700;text-transform:uppercase}
+.num.list tr.us td{font-family:Playfair,serif;font-variation-settings:"wdth" 87.5,"opsz" 60;font-size:clamp(17px,2.2vw,36px);font-weight:400;letter-spacing:-.008em;text-transform:uppercase}
 
 /* fixed chrome (like ERA) */
 .brand{position:fixed;top:28px;left:32px;z-index:50;width:92px;height:92px;mix-blend-mode:difference;color:#fff}
@@ -56,7 +60,7 @@ img{display:block;max-width:100%}
 .rail i{position:absolute;left:-2px;top:0;width:5px;height:40px;background:#fff}
 
 /* 1 HERO */
-#hero{height:420vh;position:relative;background:var(--paper)}
+#hero{height:260vh;position:relative;background:var(--paper)}
 #hero .stick{position:sticky;top:0;height:100vh;overflow:hidden}
 #hero .photo{position:absolute;inset:0;clip-path:inset(6vh 22vw 0 22vw round 50vw 50vw 0 0);will-change:clip-path}
 #hero .photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
@@ -68,6 +72,8 @@ img{display:block;max-width:100%}
 #hero .switch .disp:last-child{text-align:right}
 #hero .switch .toggle{display:flex;gap:14px;align-items:center;font:600 expanded 10px Archivo;letter-spacing:.2em}
 #hero .switch .toggle b{width:70px;height:1px;background:#fff8}
+#hero .facts{position:absolute;left:4vw;bottom:7vh;max-width:16vw;color:var(--ink);z-index:3;font-size:13px;line-height:1.7;letter-spacing:.06em}
+#hero .facts b{display:block;font:400 clamp(26px,2.4vw,40px)/1 Playfair;font-variation-settings:"wdth" 87.5,"opsz" 60;letter-spacing:-.01em;margin:6px 0 8px}
 #hero .hint{position:absolute;bottom:4vh;left:50%;transform:translateX(-50%);color:#fff;z-index:3}
 
 /* 2 STATEMENT ARCH */
@@ -92,7 +98,7 @@ img{display:block;max-width:100%}
 #history .lead{max-width:620px;margin:8vh auto 0;text-align:center;font-size:15px;line-height:1.7}
 
 /* 4 COAST — horizontal */
-#coast{height:1100vh;position:relative;background:var(--paper)}
+#coast{height:800vh;position:relative;background:var(--paper)}
 #coast .stick{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center}
 #coast .track{display:flex;align-items:center;gap:6vw;padding-left:10vw;will-change:transform}
 #coast .word{font-size:min(17vw,62vh);white-space:nowrap;flex:0 0 auto;text-align:center}
@@ -152,6 +158,14 @@ img{display:block;max-width:100%}
 #space .pool{grid-column:1/13;display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center;margin-top:8vh}
 #space .pool img{filter:grayscale(1) contrast(1.1);opacity:.75;aspect-ratio:4/3}
 
+/* 8b FACTS */
+#facts{background:var(--sea);padding:14vh 8vw}
+#facts .disp{font-size:clamp(60px,7vw,120px)}
+#facts dl{display:grid;grid-template-columns:1fr 1fr;column-gap:6vw;margin-top:8vh}
+#facts dl div{display:grid;grid-template-columns:11em 1fr;gap:16px;border-top:1px solid #17324A40;padding:16px 0}
+#facts dt{font-size:11px;letter-spacing:.2em}
+#facts dd{font-size:16px;line-height:1.5;font-weight:400;text-transform:none;letter-spacing:0}
+
 /* 9 INVEST */
 
 /* 10 COMPARE */
@@ -160,24 +174,41 @@ img{display:block;max-width:100%}
 #own{background:var(--sea);padding:16vh 8vw}
 #own .disp{font-size:clamp(60px,7vw,120px)}
 #own ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:3vw;margin-top:8vh}
-#own li{border-top:1px solid var(--ink);padding-top:18px;font-size:14px;line-height:1.6}
+#own li{border-top:1px solid var(--ink);padding-top:18px;font-size:15px;line-height:1.6;font-weight:400;text-transform:none;letter-spacing:0}
 #own li b{display:block;font:400 64px Playfair;margin-bottom:10px}
 
 /* 12 CONTACT */
 #contact{background:var(--night);color:var(--paper);padding:16vh 8vw 8vh;display:grid;grid-template-columns:1.1fr 1fr;gap:6vw}
 #contact .disp{font-size:clamp(60px,7vw,120px)}
 #contact .price{font:400 clamp(50px,5vw,84px) Playfair;color:var(--sand);margin-top:5vh}
+#contact .usd{margin-top:10px;font-size:15px;opacity:.85}
 #contact form{display:grid;gap:14px;align-content:start}
 #contact input,#contact textarea,#contact select{background:transparent;border:0;border-bottom:1px solid #F3ECE060;color:var(--paper);font:400 expanded 14px Archivo;padding:14px 0;outline:none}
 #contact textarea{min-height:90px;resize:vertical}
 #contact button{margin-top:16px;justify-self:start;background:#fff;color:var(--ink);border:0;padding:16px 30px;font:600 expanded 12px Archivo;letter-spacing:.18em;text-transform:uppercase;cursor:pointer}
-#contact footer{grid-column:1/3;display:flex;justify-content:space-between;margin-top:12vh;opacity:.6}
+#contact footer{grid-column:1/-1;display:flex;justify-content:space-between;margin-top:12vh;opacity:.6}
 
 @media (max-width:800px){
   #hero .switch{padding:0 6vw}
   #map .access,  #life .split,#contact{grid-template-columns:1fr}
   #coast .card{width:70vw}#coast .stat{width:60vw}
   .rail{display:none}.brand{width:64px;height:64px;top:16px;left:16px}
+  .topnav{top:18px;right:16px}.topnav .disp{font-size:18px}.topnav .small{font-size:9px;letter-spacing:.08em}
+  #hero .switch .disp,#hero .facts{display:none}#hero .switch{justify-content:center}
+  #history .carousel{flex-direction:column;align-items:center}#history figure{width:86vw}#history figure:nth-child(2){transform:none}
+  #own ol,#facts dl{grid-template-columns:1fr}
+  #facts dl div{grid-template-columns:1fr;gap:4px}
+  .num.list .box{left:4vw;right:4vw;top:12vh;bottom:9vh;padding:12px}
+  .num.list tr:first-child{display:none}
+  .num.list tr{display:grid;grid-template-columns:1fr auto;border-bottom:1px solid #ffffff40;padding:8px 0}
+  .num.list td{border:0;padding:2px 0;font-size:13px}
+  .num.list td:nth-child(1){grid-column:1/-1;font-weight:700}
+  .num.list td:nth-child(2),.num.list td:nth-child(3){grid-column:1/-1;opacity:.85}
+  .num.list td:nth-child(5){text-align:right}
+  .num.list td:nth-child(5)::after{content:" /m²"}
+  .num.list tr.us td{font-size:20px}
+  .num .n{font-size:18vw}
+  #map svg{min-width:0}
 }
 </style>
 <script>
@@ -197,7 +228,7 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
     <text style="font:600 expanded 9px Archivo;letter-spacing:3px;fill:currentColor"><textPath href="#c">CASA ARAGÓN · OAXACA · CASA ARAGÓN · OAXACA ·</textPath></text>
     <circle cx="50" cy="50" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
 </div>
-<nav class="topnav"><a class="disp">[Book a visit]</a><span class="small">Contact · ES / EN</span></nav>
+<nav class="topnav"><a class="disp" href="#contact">Book a visit</a><span class="small">6,000,000 MXN · about US$304,000</span></nav>
 <div class="rail"><i id="railDot"></i></div>
 
 <!-- 1 HERO -->
@@ -207,6 +238,7 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
     <div class="photo" id="heroPhoto"><img src="img/palapa-room.jpg" alt="Palapa room with glass walls over the bay at Playa Aragón"></div>
     <div class="title"><div class="disp">Casa<br>Aragón</div><div class="script">Oaxaca</div></div>
     <div class="switch"><span class="disp ph">[A life]</span><span class="toggle">CITY <b></b> COAST</span><span class="disp ph">[without choosing]</span></div>
+    <div class="facts small">For sale<b>6,000,000 MXN</b>About US$304,000<br>2 bedrooms · 180 m²<br>Near Zipolite, Oaxaca</div>
     <div class="hint small">Scroll</div>
   </div>
 </section>
@@ -248,12 +280,10 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
       <div class="num panel"><img src="img/terrace-bay-2.jpg" alt=""><div class="disp n">63%</div><p>More visitors to this coast than in 2019.</p><div class="src">Sectur Oaxaca · Ventanilla–Puerto Ángel · 2019 vs 2025</div></div>
       <div class="disp word">Pacific</div>
       <div class="num panel r"><img src="img/railing-beach.jpg" alt=""><div class="disp n">Twice</div><p>As many people fly into Puerto Escondido as in 2019. Five new direct flights from the US and Canada.</p><div class="src">AFAC · PXM passengers 2019 vs 2025</div></div>
-      <div class="num panel"><img src="img/palapa-deck.jpg" alt=""><div class="disp n">0</div><p>Five-star hotels on this coast. Only small posadas and cabañas, about 10 rooms each.</p><div class="src">Sectur Oaxaca 2025 · hotels by category</div></div>
+      <div class="num panel"><img src="img/palapa-deck.jpg" alt=""><div class="disp n">0</div><p>Five-star hotels on this coast. Only small guesthouses and cabins, about 10 rooms each.</p><div class="src">Sectur Oaxaca 2025 · hotels by category</div></div>
       <div class="disp word">Why<br>here</div>
-      <div class="num panel"><img src="img/hero-terrace-bay.jpg" alt=""><div class="disp n">70 min</div><p>By car to Zicatela, the "Mexican Pipeline". A World Surfing Reserve since March 2026. Easy waves at San Agustinillo.</p><div class="src">Save The Waves · WSR #14 · drive time Google Maps</div></div>
+      <div class="num panel"><img src="img/hero-terrace-bay.jpg" alt=""><div class="disp n">70 min</div><p>By car to Zicatela, the "Mexican Pipeline". A World Surfing Reserve since March 2026. Easy waves at San Agustinillo.</p><div class="src">Save The Waves · World Surfing Reserve no. 14 · drive time Google Maps</div></div>
       <div class="num panel r"><img src="img/stairs-outside.jpg" alt=""><div class="disp n">3 hours</div><p>Direct from Houston (2h47). Dallas 3h16. Toronto and Vancouver fly direct in winter.</p><div class="src">Airline schedules · Jan 2027 · seasonal routes</div></div>
-      <div class="num panel"><img src="img/facade.jpg" alt=""><div class="disp n">18</div><p>Homicides per 100,000 people in Oaxaca. The national average is 21. Canada has no regional warning for Oaxaca.</p><div class="src">INEGI 2025 (preliminary) · Canada travel advice 3 Dec 2026</div></div>
-      <div class="disp word">Coast</div>
     </div>
   </div>
 </section>
@@ -266,12 +296,12 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
     <path class="coast" id="coastLine" d="M0,150 C80,140 120,190 190,200 C260,210 300,150 360,165 C420,180 450,240 520,245 C580,250 610,205 660,210 C710,215 735,270 800,272 C860,274 880,225 940,222 C1000,219 1030,262 1090,262 C1150,262 1170,215 1230,205 C1290,195 1330,230 1400,225"/>
     <path class="route" id="routeLine" d="M760,268 C740,230 700,215 660,210 M760,268 C800,272 860,274 940,222"/>
     <g><circle cx="190" cy="200" r="5" fill="#17324A"/><text x="150" y="232">PUERTO ÁNGEL</text><text class="t" x="150" y="250">[x min]</text></g>
-    <g><circle cx="520" cy="245" r="5" fill="#17324A"/><text x="480" y="285">ZIPOLITE</text><text class="t" x="480" y="303">3 min scooter</text></g>
+    <g><circle cx="520" cy="245" r="5" fill="#17324A"/><text x="480" y="285">ZIPOLITE</text><text class="t" x="480" y="303">3 MIN BY CAR OR SCOOTER</text></g>
     <g class="home"><circle cx="760" cy="268" r="12" fill="#B4552E"/><circle cx="760" cy="268" r="24" fill="none" stroke="#B4552E"/><text x="700" y="320">Casa Aragón</text></g>
     <g><circle cx="940" cy="222" r="5" fill="#17324A"/><text x="890" y="190">SAN AGUSTINILLO</text><text class="t" x="890" y="172">[x min]</text></g>
     <g><circle cx="1090" cy="262" r="5" fill="#17324A"/><text x="1050" y="300">MAZUNTE</text><text class="t" x="1050" y="318">[x min]</text></g>
     <g><circle cx="1230" cy="205" r="5" fill="#17324A"/><text x="1180" y="172">PUNTA COMETA</text><text class="t" x="1180" y="154">[sunset point]</text></g>
-    <text class="t" x="640" y="150">7 MIN WALK TO THE BEACH</text>
+    <text class="t" x="640" y="150">7 MIN WALK TO THE BEACH [WHICH BEACH?]</text>
   </svg>
   <div class="access">
     <div><div class="disp">1h15</div><p class="ph">[CDMX → Huatulco, direct]</p></div>
@@ -292,10 +322,7 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
   </div>
 </section>
 <div class="nums" id="lifeNums">
-  <div class="num panel"><img src="img/lounge-terrace.jpg" alt=""><div class="disp n">355</div><p>Places to eat and drink within 10 minutes of the door.</p><div class="src">Google Maps count · Zipolite to Mazunte · Dec 2026</div></div>
-  <div class="num panel r"><img src="img/pergola-terrace.jpg" alt=""><div class="disp n">85</div><p>Bars and night spots. Most of them in Zipolite, 3 minutes away.</p><div class="src">Google Maps count · Dec 2026</div></div>
-  <div class="num panel"><img src="img/kitchen.jpg" alt=""><div class="disp n">20</div><p>Kinds of food: Moroccan, French, Italian, Thai, sushi, Oaxacan and more.</p><div class="src">Google Maps categories · Dec 2026</div></div>
-  <div class="num panel r"><img src="img/bedroom-palapa.jpg" alt=""><div class="disp n">105</div><p>Places that guests rate 4.5 stars or more.</p><div class="src">Google Maps · 50+ reviews each · Dec 2026</div></div>
+  <div class="num panel"><img src="img/lounge-terrace.jpg" alt=""><div class="disp n">355</div><p>Places to eat and drink within 10 minutes by car. 85 of them are bars, most in Zipolite. About 20 kinds of food, from Oaxacan to Thai. 105 have 4.5 stars or more.</p><div class="src">Google Maps count · Zipolite to Mazunte · Dec 2026</div></div>
 </div>
 
 
@@ -312,11 +339,11 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
   <div class="archwrap">
     <div class="disp stack">The space<br>to<span class="script">live in</span></div>
     <div class="collage">
-      <figure class="c1"><img src="img/bedroom.jpg" alt=""><figcaption class="small">[2 king suites]</figcaption></figure>
-      <figure class="c2"><img src="img/kitchen.jpg" alt=""><figcaption class="small">[Kitchen · parota wood]</figcaption></figure>
-      <figure class="c3"><img src="img/pergola-terrace.jpg" alt=""><figcaption class="small">[30 m² panoramic terrace]</figcaption></figure>
+      <figure class="c1"><img src="img/bedroom.jpg" alt=""><figcaption class="small">2 king suites, each with its own bathroom</figcaption></figure>
+      <figure class="c2"><img src="img/kitchen.jpg" alt=""><figcaption class="small">Kitchen · parota wood table</figcaption></figure>
+      <figure class="c3"><img src="img/pergola-terrace.jpg" alt=""><figcaption class="small">30 m² terrace · view to Punta Cometa</figcaption></figure>
       <figure class="c4"><img src="img/bathroom.jpg" alt=""><figcaption class="small">[Stone &amp; tile]</figcaption></figure>
-      <figure class="c5"><img src="img/stairs-outside.jpg" alt=""><figcaption class="small">[Easy access · 2 roads · parking]</figcaption></figure>
+      <figure class="c5"><img src="img/stairs-outside.jpg" alt=""><figcaption class="small">2 access roads · 1 parking space</figcaption></figure>
       <div class="pool">
         <img src="img/sketch.jpg" alt="Concept sketch with a pool">
         <div><div class="disp" style="font-size:clamp(50px,5vw,90px)">[Pool —<br>possible]</div><p class="small ph" style="margin-top:14px">[Concept only. Not built.]</p></div>
@@ -325,19 +352,41 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
   </div>
 </section>
 
+<!-- 8b FACTS -->
+<section id="facts">
+  <span class="frame-tag" style="position:relative;display:inline-block;left:0;transform:none;margin-bottom:20px">Frame 8b · The facts</span>
+  <div class="disp">The house,<br>plainly</div>
+  <dl>
+    <div><dt>Price</dt><dd>6,000,000 MXN, about US$304,000. Cash sale: banks do not lend on comunal land.</dd></div>
+    <div><dt>Land</dt><dd>300 m² plot, on comunal land (see below)</dd></div>
+    <div><dt>House</dt><dd>180 m² on 2 levels. Reinforced concrete, built 2020–2022.</dd></div>
+    <div><dt>Bedrooms</dt><dd>2 king suites, each with its own bathroom. One more half bathroom.</dd></div>
+    <div><dt>Rooms</dt><dd>Living room, kitchen, laundry, 30 m² terrace with an ocean view</dd></div>
+    <div><dt>Power</dt><dd>Solar panels <span class="ph">[size in kW to confirm]</span></dd></div>
+    <div><dt>Water</dt><dd>8,000-litre cistern <span class="ph">[delivery cost to confirm]</span></dd></div>
+    <div><dt>Internet</dt><dd class="ph">[Starlink or fibre: to confirm]</dd></div>
+    <div><dt>Access</dt><dd>2 access roads, 1 parking space. 7 minutes on foot to the beach.</dd></div>
+    <div><dt>Storms</dt><dd>Came through a hurricane with no major damage <span class="ph">[which one: to confirm]</span></dd></div>
+    <div><dt>Yearly costs</dt><dd class="ph">[Property tax, water, upkeep, palm-roof care: to confirm]</dd></div>
+    <div><dt>Furniture</dt><dd class="ph">[Included or not: to confirm]</dd></div>
+    <div><dt>Safety</dt><dd class="ph">[US travel advisory level for Oaxaca: Ofir to check on travel.state.gov]</dd></div>
+  </dl>
+</section>
+
 <!-- 9 INVEST -->
 <section id="invest" class="nums">
   <div class="num"><span class="frame-tag">Frame 9 · The house as an investment</span><img src="img/terrace-bay-2.jpg" alt=""><div class="disp lead">When you are away,<br>the house works.</div></div>
-  <div class="num panel"><img src="img/terrace-wide.jpg" alt=""><div class="disp n">3,000</div><p>Pesos a night, December to April. The top 10% of Zipolite rentals charge 2,750. This house sits just above.</p><div class="src">AirROI · top 10% of Zipolite listings · 2025–26</div></div>
-  <div class="num panel r"><img src="img/living.jpg" alt=""><div class="disp n">30,000</div><p>Pesos a month, when you rent it for long stays in the quiet months.</p><div class="src">Monthly rents for sea-view 2BR houses · Puerto Escondido, Huatulco</div></div>
-  <div class="num panel"><img src="img/bedroom.jpg" alt=""><div class="disp n">32,000</div><p>Pesos a month left for you after all costs, in a normal year.</p><div class="src">Own rental model · base case · 6.4% a year after costs</div></div>
-  <div class="num panel r"><img src="img/house-in-jungle.jpg" alt=""><div class="disp n">6.4%</div><p>Of the price comes back to you every year after costs, in a normal year. A quiet year gives 5.5%. A good year gives 7.6%.</p><div class="src">Own rental model · 3 scenarios</div></div>
+  <div class="num panel"><img src="img/terrace-wide.jpg" alt=""><div class="disp n">3,000</div><p>Pesos a night, December to April. The top 10% of Zipolite rentals charge 2,750. This house sits just above.</p><div class="src">AirROI rental data · top 10% of Zipolite listings · 2025–26</div></div>
+  <div class="num panel r"><img src="img/living.jpg" alt=""><div class="disp n">30,000</div><p>Pesos a month for long stays from May to November, the quiet months.</p><div class="src">Monthly rents for sea-view 2BR houses · Puerto Escondido, Huatulco</div></div>
+  <div class="num panel"><img src="img/bedroom.jpg" alt=""><div class="disp n">385,000</div><p>Pesos a year left for you in a normal year: about 98 nights booked in winter, long stays the rest of the year. Costs paid first: a local manager, platform fees, tax, cleaning, internet, water.</p><div class="src">Own rental model · base case · costs about 30% of short stays, 15% of long stays</div></div>
+  <div class="num panel r"><img src="img/house-in-jungle.jpg" alt=""><div class="disp n">6.4%</div><p>Of the price comes back to you each year, in a normal year. A quiet year gives 5.5%. A good year gives 7.6%. Your tax depends on you: ask a Mexican accountant.</p><div class="src">Own rental model · 3 scenarios · an estimate, not a promise</div></div>
 </section>
 
 <!-- 10 COMPARE (comunal land only, per Ofir) -->
 <section id="compare" class="nums">
-  <div class="num"><span class="frame-tag">Frame 10 · Comparison</span><img src="img/stairs-living.jpg" alt=""><div class="disp n">33,333</div><p>Pesos per m². The middle of what houses on comunal land ask between Zipolite and Mazunte.</p><div class="src">21 comunal-land listings · Dec 2026</div></div>
+  <div class="num"><span class="frame-tag">Frame 10 · Comparison</span><img src="img/stairs-living.jpg" alt=""><div class="disp n">33,333</div><p>Pesos per m² for this house. Houses on comunal land between Zipolite and Mazunte ask about 33,400 in the middle. This price sits right at the market.</p><div class="src">Median of 8 listings in the Zipolite–Mazunte area · from 21 comunal listings found · Dec 2026</div></div>
   <div class="num list"><img src="img/terrace-wide.jpg" alt="">
+  <div class="box" data-lenis-prevent>
   <table>
     <tr><th>Comunal land only</th><th></th><th>Built</th><th>Asking</th><th>Per m²</th></tr>
     <tr class="us"><td>Casa Aragón</td><td>2 bed · ocean view</td><td>180 m²</td><td>6,000,000 MXN</td><td>33,333</td></tr>
@@ -350,7 +399,9 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
     <tr class=""><td>Huatulco, Cuatunalco</td><td>8 bed · beachfront · pool</td><td>550 m²</td><td>24,000,000 MXN</td><td>43,636</td></tr>
     <tr class=""><td>Salchi, Pochutla coast</td><td>2 bed · ocean view</td><td>240 m²</td><td>11,440,000 MXN</td><td>47,667</td></tr>
   </table>
-  <div class="src">Asking prices (sold = last asking price) · Salchi US$579k at 19.76 · all on comunal land, acta de posesión</div></div>
+  <p class="note">Price per m² is a guide only. The view, a pool and the walk to the beach change the price. Comunal land: the local community owns the land, and you hold the right to the house and plot.</p>
+  </div>
+  <div class="src">Asking prices (sold = last asking price) · Salchi US$579k at 19.76 MXN · all on comunal land</div></div>
 </section>
 
 <!-- 11 OWNERSHIP -->
@@ -358,10 +409,10 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
   <span class="frame-tag" style="position:relative;display:inline-block;left:0;transform:none;margin-bottom:20px">Frame 11 · Ownership, plainly</span>
   <div class="disp">How ownership<br>works here</div>
   <ol>
-    <li><b>1</b><span class="ph">[Comunal land, like most of this coast]</span></li>
-    <li><b>2</b><span class="ph">[Posesión transferred to you]</span></li>
+    <li><b>1</b><span class="ph">[Comunal land, like most of this coast: the local community owns the land. You hold the right to the house and plot.]</span></li>
+    <li><b>2</b><span class="ph">[That right moves to you in an acta de posesión, the community's record of who holds each plot.]</span></li>
     <li><b>3</b><span class="ph">[The comunidad signs. Anyone who does not live on the coast counts as an outsider, Mexican or not: lawyer to confirm the steps]</span></li>
-    <li><b>4</b><span class="ph">[A local lawyer guides each step]</span></li>
+    <li><b>4</b><span class="ph">[A local lawyer guides each step. Cash sale: banks do not lend on comunal land.]</span></li>
   </ol>
 </section>
 
@@ -371,6 +422,7 @@ for(var n in P[k]){d.setProperty('--'+n,P[k][n]);}d.setProperty('--sand',P[k].pa
     <span class="frame-tag" style="position:relative;display:inline-block;left:0;transform:none;margin-bottom:20px">Frame 12 · Price + contact</span>
     <div class="disp ph">[Come see it<br>at sunset]</div>
     <div class="price">6,000,000 MXN</div>
+    <p class="usd">About US$304,000 · 2 bedrooms · 180 m² on a 300 m² plot</p>
   </div>
   <form id="leadForm" action="#" method="POST">
     <input name="name" placeholder="Name" required>
